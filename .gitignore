@@ -1,0 +1,15 @@
+/dontpush.md
+.exe
+.o
+.env
+/env
+env
+/idea
+.idea
+/vscode
+.vscode
+.venv
+/venv
+.pem
+.key
+/saves.txt

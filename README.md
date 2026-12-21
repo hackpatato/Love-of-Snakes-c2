@@ -18,6 +18,8 @@ openssl req -x509 -newkey rsa:2048 -nodes \
 ```
 and
 ```
+git clone https://github.com/hackpatato/Love-of-Snakes-c2.git
+cd Love-of-Snakes-c2
 cd server
 server.py
 ```

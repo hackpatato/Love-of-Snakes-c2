@@ -7,8 +7,6 @@
 
 ![logo](logo.svg)
 
-## for build
-
 ### for tls
 ```
 openssl req -x509 -newkey rsa:2048 -nodes \

@@ -9,8 +9,15 @@
 ![logo](logo.svg)
 
 ## for build
-- read server/tls.md AND
 
+### for tls
+```
+openssl req -x509 -newkey rsa:2048 -nodes \
+  -keyout key.pem -out cert.pem -days 365 \
+  -subj "/CN=127.0.0.1" \
+  -addext "subjectAltName=IP:127.0.0.1"
+```
+and
 ```
 cd server
 server.py

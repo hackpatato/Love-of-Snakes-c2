@@ -11,7 +11,7 @@
 ## for build
 - read server/tls.md AND
 
-```run```
+```
 cd server
 server.py
 ```

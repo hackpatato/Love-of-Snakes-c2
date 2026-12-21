@@ -8,11 +8,12 @@ app = FastAPI()
 class data3payload(BaseModel):
     data3save: str
 
+data1 = input("Parameter : ")
+data2 = input("Powershell command : ")
 
 @app.get("/inputss")
 def inputss():
-    data1 = input("Parameter : ")
-    data2 = input("Powershell command : ")
+
     return {"parameter:": data1, "Powershell command": data2}
 
 
